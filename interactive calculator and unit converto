@@ -1,0 +1,78 @@
+
+def calculator():
+    print("\n--- Calculator ---")
+    print("1. Addition")
+    print("2. Subtraction")
+    print("3. Multiplication")
+    print("4. Division")
+
+    choice = int(input("Enter your choice: "))
+
+    a = float(input("Enter first number: "))
+    b = float(input("Enter second number: "))
+
+    if choice == 1:
+        print("Result:", a + b)
+
+    elif choice == 2:
+        print("Result:", a - b)
+
+    elif choice == 3:
+        print("Result:", a * b)
+
+    elif choice == 4:
+        if b != 0:
+            print("Result:", a / b)
+        else:
+            print("Cannot divide by zero")
+
+    else:
+        print("Invalid choice")
+
+
+def unit_converter():
+    print("\n--- Unit Converter ---")
+    print("1. Kilometer to Meter")
+    print("2. Meter to Kilometer")
+    print("3. Celsius to Fahrenheit")
+    print("4. Kilogram to Gram")
+
+    choice = int(input("Enter your choice: "))
+    value = float(input("Enter value: "))
+
+    if choice == 1:
+        print("Result:", value * 1000, "meters")
+
+    elif choice == 2:
+        print("Result:", value / 1000, "kilometers")
+
+    elif choice == 3:
+        print("Result:", (value * 9/5) + 32, "°F")
+
+    elif choice == 4:
+        print("Result:", value * 1000, "grams")
+
+    else:
+        print("Invalid choice")
+
+
+while True:
+    print("\n===== MAIN MENU =====")
+    print("1. Calculator")
+    print("2. Unit Converter")
+    print("3. Exit")
+
+    choice = int(input("Enter your choice: "))
+
+    if choice == 1:
+        calculator()
+
+    elif choice == 2:
+        unit_converter()
+
+    elif choice == 3:
+        print("Thank you!")
+        break
+
+    else:
+        print("Invalid choice")
